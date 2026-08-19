@@ -1,0 +1,44 @@
+$color-fondo-body: #0a0a0a;
+$color-fondo-header: #161616e3;
+$color-fondo-producto: #2c2c2c9c;
+
+$color-texto: #ffffff;
+$color-texto-producto: #ebe9e9c4;
+
+$color-borde: #f70000;
+$color-borde2: #d1d1d1;
+
+$color-boton: #ffffffbe;
+$color-boton-hover: #8b8b8b;
+.btn {
+    display: block;
+    margin-top: 2rem;
+    padding: 12px 24px;
+    background-color: $color-boton;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: 0.3s;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+
+    &:hover {
+        transform: scale(1.05);
+        background-color: $color-boton-hover;
+    }
+}
+.social-img {
+    width: 60px;
+    height: 60px;
+}
+.item {
+    border-color: $color-borde;
+}
+@mixin centrar-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+%transicion-hover {
+    transition: transform 200ms ease, box-shadow 400ms ease;
+}

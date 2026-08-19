@@ -1,0 +1,41 @@
+@use "../utilities" as *;
+
+.nosotros {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 20px;
+}
+
+.nosotros-img {
+    @include centrar-flex;
+    width: 40%;
+}
+
+.nosotros h2 {
+    margin-top: 3rem;
+    font-size: 2rem;
+}
+
+.nosotros-text {
+    color: $color-texto;
+    max-width: 1000px;
+    margin-left: 20px;
+}
+@media (max-width: 768px) {
+    .nosotros {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nosotros-img img {
+        width: 100%;
+        margin-top: 40px;
+        margin-bottom: -5rem;
+    }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+    .nosotros-text {
+        padding-right: 2rem;
+    }
+}

@@ -1,0 +1,13 @@
+@use "../utilities" as *;
+
+.contacto-info {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: $color-texto;
+}
+@media (max-width: 768px) {
+    .contacto-info h1 {
+        font-size: 1.5rem;
+    }
+}

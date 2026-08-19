@@ -1,0 +1,51 @@
+@use "../utilities" as *;
+
+.owner-main {
+    @include centrar-flex;
+    gap: 4rem;
+    margin: 4rem auto;
+}
+
+.owner-texto {
+    color: $color-texto;
+    font-family: "Roboto Condensed", sans-serif;
+    text-align: left;
+    max-width: 600px;
+}
+
+.cartas {
+    color: $color-texto;
+    font-family: "Roboto Condensed", sans-serif;
+    text-align: center;
+}
+
+.carta {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+    gap: 2rem;
+    padding: 2rem;
+}
+@media (max-width: 768px) {
+    .owner-main {
+        flex-wrap: wrap;
+        margin: 2rem;
+    }
+
+    .owner-main img {
+        width: 80%;
+        margin-left: 15%;
+    }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+    .owner-main {
+        gap: 2rem;
+        margin: 3rem 2rem;
+    }
+
+    .owner-texto {
+        h2 {
+            font-size: 2.7rem;
+        }
+    }
+}

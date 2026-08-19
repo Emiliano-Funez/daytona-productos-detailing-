@@ -1,0 +1,47 @@
+@use "../utilities" as *;
+
+.gale {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    margin-top: 6rem;
+    padding: 2rem;
+}
+
+.producto {
+    height: 17rem;
+    width: 17rem;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, .15);
+    background-color: $color-fondo-producto;
+    padding: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: $color-texto-producto;
+    font-family: "Roboto Condensed", sans-serif;
+    @extend %transicion-hover;
+
+    img {
+        width: 100%;
+        height: 11rem;
+        object-fit: contain;
+        transition: transform 0.3s ease;
+    }
+
+    &:hover {
+        transform: translateY(-20px);
+        box-shadow: 0 10px 10px $color-borde2;
+    }
+}
+@media (max-width: 768px) {
+    .producto {
+        width: 80%;
+        justify-content: center;
+    }
+
+    .gale {
+        gap: 1rem;
+        padding: 1rem;
+    }
+}
